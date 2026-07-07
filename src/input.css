@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme{
+    --color-backgrond:#F9F9F7;
+    --color-forground:#FFFFFF;
+    --color-main:#2C2F24;
+    --color-muted:#AD343E;
+    --color-topbar:#474747;
+    --color-redbutton:#AD343E;
+    --font-primary:"DM Sans";
+    --font-fortext:"Playfair Display";
+    --color-hover_color: #B2E3FF;
+    --color-menup:#414536;
+    --color-iconBG:#F9F9F71F;
+}
+@layer base{
+    img , li {
+        cursor: pointer;
+    }
+    body{
+        font-family: var(--font-primary)
+    }
+    h2{
+        font-family: "Playfair Display";
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 40px;
+        line-height: 50.5px;
+         }
+    h3{
+          font-family: "DM Sans";
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 20px;
+          line-height: 30px;
+         letter-spacing: -3%;
+        ;
+
+    }  
+    p{
+
+    }  
+   
+}
+
+@utility container_auto{
+    @apply container mx-auto ;
+}
+@utility row{
+    @apply flex justify-between items-center;
+}
+@utility icons_topbar_right{
+    @apply w-[15px] h-[15px] md:w-[27.17px] md:h-[27.17px] flex justify-center items-center bg-iconBG rounded-full hover:bg-gray-500 transition-[.5s];
+}
+@utility icons_footer_right{
+    @apply w-[20px] h-[20px] md:w-[27.17px] md:h-[27.17px] flex justify-center items-center bg-muted rounded-full hover:bg-gray-500 transition-[.5s];
+}
+@utility topbar_icon{
+    @apply gap-[8px] items-center text-backgrond py-[10px] font-primary ;
+}
+@utility list_hover{
+    @apply w-[65px] h-[20px] md:w-[77px] md:h-[32px] flex justify-center items-center rounded-[32px] hover:bg-[#DBDFD0] transition-[.5s] py-[4px] px-[16px];
+}
+@utility list_text{
+    @apply font-medium text-[16px] leading-[24px] text-main;
+}
+@utility absolute_hero{
+    @apply absolute inset-0 flex flex-col gap-[15px] lg:gap-[30px] text-main w-[95%] md:w-[80%] lg:w-[60%] xl:w-[60%]  mx-auto text-center items-center justify-center;
+}
+@utility hero{
+    @apply absolute inset-0 flex flex-col gap-[15px] lg:gap-[30px] text-main w-[95%] md:w-[90%] lg:w-[85%] xl:w-[80%]  mx-auto text-center items-center justify-center;
+}
+
+@utility button{
+    @apply font-bold rounded-[118px] text-[10px] md:text-[16px]  border-[1.5px] text-main  py-[10px] px-[14px] md:py-[12px] md:px-[24px];
+}
+@utility button_hero{
+    @apply font-bold rounded-[118px] text-[10px] md:text-[14px] border-[1.5px] border-[#DBDFD0] text-main w-[80px] h-[20px] md:w-[100px] md:h-[30px] lg:w-[150px] lg:h-[48px]  flex items-center justify-center;
+}
+@utility button_hero_sm{
+    @apply grid grid-cols-3 gap-[10px] ;
+}
+@utility button_hero_md{
+    @apply flex flex-row ;
+}
+@utility button_hover{
+    @apply  hover:bg-[#3f413d86] transition-[.5s] ;
+}
+@utility button_hover_red{
+    @apply  hover:bg-muted hover:text-forground transition-[.5s] ;
+}
+@utility menu_p{
+    @apply font-[400] text-[16px] leading-[24px] text-menup;
+}
+@utility menu_items{
+    @apply flex flex-col gap-[20px] text-center items-center rounded-[12px] py-[30px] px-[24px] border-[1.5px] border-[#DBDFD0];
+}
+@utility menu_border{
+    @apply  rounded-[12px]  border-[1.5px] border-[#DBDFD0];
+}
+@utility serveices_items{
+    @apply flex flex-col gap-[30px]   rounded-[12px] py-[30px] px-[24px];
+}
+@utility span_contant{
+    @apply font-primary text-[10px] md:text-[12px]  lg:text-[14px] font-medium;
+}
+@utility serve_items{
+    @apply flex flex-col gap-[15px]   rounded-[12px] bg-white ;
+}
